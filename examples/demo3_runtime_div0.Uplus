@@ -1,0 +1,7 @@
+/* Runtime Error: Division by Zero */
+▶ {
+  ● ≔ 10
+  ○ ≔ 0
+  ✎ ● ÷ ○
+  → 0
+} ∎

@@ -1,0 +1,7 @@
+/* Runtime Error: Dynamic Array Bounds Check */
+▶ {
+  ○ ≔ 3
+  □ ≔ [10, 20, 30]
+  ✎ □[○]
+  → 0
+} ∎

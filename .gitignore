@@ -43,10 +43,7 @@ CTestTestfile.cmake
 
 skills/
 docs/
-README.md
 
 scratch/
-*.sh
 tests/
-examples/*
 build.cmd

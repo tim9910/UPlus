@@ -1,0 +1,33 @@
+/* Demo 1: Basic Features (U+ Pure Unicode) */
+// 1. Variables & Basic Arithmetic (+ - × ÷ %)
+★ ≡ 5
+● : ℤ ≔ 12
+▲ ≔ ● ÷ 2
+✎ "arith:● + ▲ = ", ●, "+" , ▲ , "=" , ● + ▲
+✎ "arith:● - ▲ = ", ●, "-" , ▲ , "=" , ● - ▲
+✎ "arith:● × ▲ = ", ●, "×" , ▲ , "=" , ● × ▲
+✎ "arith:● ÷ ▲ = ", ●, "÷" , ▲ , "=" , ● ÷ ▲
+✎ "arith:● % ★ = ", ●, "%" , ★ , "=" , ● % ★
+
+// 2. Condition (if / else + logic ∧ ¬)
+▲ ≥ ★ ∧ ¬(● = 0) ?
+  ⇒ ✎ "cond: ▲ ≥ ★ ∧ ¬(● = 0) :", ▲, "≥", ★, "∧ ¬(", ●, "= 0) -> then TRUE"
+  ✕ ✎ "cond: ▲ ≥ ★ ∧ ¬(● = 0) :", ▲, "≥", ★, "∧ ¬(", ●, "= 0) -> else FALSE"
+
+// 3. For Loop (∀ 1..=5, skip 3 with ↩)
+◆ ≔ 0
+∀ ○ ∈ 1..=5 {
+  ○ = 3 ? ⇒ ↩
+  ◆ +← ○
+  ✎ "for: +", ○, "-> ◆ =", ◆
+}
+✎ "for (1..=5, skip 3): sum =", ◆
+
+// 4. While Loop (↻ with break ⇥)
+↻ ▲ > 0 {
+ ✎ "while: ▲ =", ▲
+ ▲ = 4 ? ⇒ ⇥
+ ▲ ← ▲ - 1
+}
+✎ "while (break at 4): stop =", ▲
+∎

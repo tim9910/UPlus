@@ -1,0 +1,6 @@
+/* Compile-Time Error: Bad Syntax (+ ÷) */
+▶ {
+  ● ≔ 10
+  ▲ ≔ ● + ÷ 5
+  → 0
+} ∎

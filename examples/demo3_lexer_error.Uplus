@@ -1,0 +1,4 @@
+/*Lexer Error (Unrecognized Symbol)*/
+▶ {
+    → 3 @ 5  // error: stray '@'
+} ∎
