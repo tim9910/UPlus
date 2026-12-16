@@ -1,0 +1,71 @@
+P1:
+老師好，大家好，今天要展示一個以 Unicode符號設計的程式語言與編譯器 —— U+（Uplus）
+  │ Hello Professor, and hello everyone. Today I'm going to present U+ (Uplus) — a
+  │ programming language and compiler designed with Unicode symbols.
+  
+  
+P2:
+U+ 的核心概念：用直覺的數學與幾何符號寫程式。
+  │ U+'s core concept is simple: you write code using intuitive math and geometric
+  │ symbols.
+  
+  
+P3:
+整個編譯器是由 Flex、Bison、C++ 搭配 LLVM 實作而成，從 Unicode 原始碼一路編譯成原生執行檔。  
+  │ This compiler is built using Flex, Bison, C++, and LLVM, compiling Unicode source
+  │ code directly into a native executable.
+  
+  
+P4:
+接下來的這兩頁是 U+ 的語法定義，右邊附上 C++ 對照。
+這一頁是基礎語法，分成四類：
+
+第一，變數與型別，用圓形、三角形、方塊這類幾何圖形當變數名稱，並用數學符號區分變數和常數；
+第二，函式與輸入輸出，用代表 function 的符號、鉛筆代表印出；
+第三，數學與邏輯，直接還原乘除、大小於，以及數學上的「且、或、非」；
+第四，條件與迴圈，用問號、箭頭和打叉表示 if-else，也用對應符號定義了for、while，以及 break 跟 continue。
+
+  │ The next two slides define U+'s syntax, with C++ equivalents on the right.
+  │ This slide covers the core syntax in four categories:
+  │
+  │ First, variables and types: we use geometric shapes—like circles, triangles, and 
+  │ squares—as variable names, and math symbols to tell variables and constants apart.
+  │
+  │ Second, functions and I/O: we use a function symbol for functions, and a pencil
+  │ symbol for printing.
+  │  
+  │ Third, math and logic: we use standard multiply, divide, comparisons, and math
+  │ symbols for AND, OR, and NOT.
+  │
+  │ Fourth, conditions and loops: a question mark, arrow, and cross represent if-else,
+  │ along with symbols for for, while, break, and continue.
+
+P5:
+這頁上面是 Array、Set、Dictionary、集合運算跟鏈式呼叫；下面是編譯期跟執行期的錯誤處理，包含語法錯誤、除以零。
+  │ The top half covers arrays, sets, dictionaries, collection operations, and chained function calls.
+  │ The bottom half covers compile-time and runtime error handling, such as syntax errors and division by zero.
+  
+P6:
+第一個 Demo 測試基礎語法:
+輸出依序對應到：變數宣告與四則運算、if-else 條件判斷、for 迴圈搭 continue 跳過 3 算出 12，以及 while 迴圈在 1 用 break 跳出。
+
+  │ The first demo tests the basic syntax.
+  │ The outputs show, in order: variable declarations and arithmetic, an if-else
+  │ condition, a for loop using continue to skip 3 and sum to 12, and a while loop
+  │ that breaks at 1.
+  
+P7:
+第二個 Demo 是進階與創意功能。這支程式先定義了兩個函式，接著四行輸出依序是：
+第一，陣列把前兩個數字交換，並直接算出長度 3、總和 12、平均 4；
+第二，Set 自動去重，增刪元素後查詢 5 在不在裡面，直接印出 TRUE；
+第三，Dictionary 動態新增鍵值，並測試取值跟查詢；最後是鏈式呼叫，把 5 依序往右串進兩個函式，從 5 變 10 再變 13。
+
+  │ The second demo shows our advanced and creative features. The program first defines two functions, followed by four outputs:
+  │
+  │ First, an array swaps its first two numbers and directly computes the length of 3, sum of 12, and average of 4.
+  │ Second, a set automatically removes duplicates, adds and removes elements, and checks if 5 is in the set—printing TRUE.
+  │ Third, a dictionary dynamically adds a new key-value pair, and tests lookup and key check.
+  │ Finally, chained calls pass 5 from left to right through both functions—going from 5 to 10, and then to 13.
+  
+P8:
+最後 Demo 測四種錯誤：前兩個在編譯期直接抓出未知符號 @ 跟語法錯誤；後兩個在執行期用 Runtime Trap 攔下陣列超界跟除以零，印出訊息安全結束。
